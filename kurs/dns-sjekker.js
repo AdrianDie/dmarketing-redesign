@@ -333,7 +333,7 @@
     }
 
     if (res.stop) {
-      h += box('bad', '<b>Stopp, ikke slett noe ennå.</b> E-posten din går via samme adresse som den gamle nettsiden. Sletter du A-posten, kan e-posten slutte å virke. Send oss en e-post på <a href="mailto:adrian@dmarketing.no">adrian@dmarketing.no</a>, så hjelper vi deg med dette steget.');
+      h += box('bad', '<b>Stopp, ikke slett noe ennå.</b> E-posten din går via samme adresse som den gamle nettsiden. Sletter du A-posten, kan e-posten slutte å virke. Send oss en e-post på <a href="mailto:adrian@etdconsulting.no">adrian@etdconsulting.no</a>, så hjelper vi deg med dette steget.');
     } else {
       h += section('slett', 'Slett disse i Cloudflare', 'Dette er den gamle nettsiden. Klikk <b>Delete</b> på hver av dem.',
         res.slett, d, 'Fant ingen gamle nettsideposter. Du trenger ikke slette noe.');
