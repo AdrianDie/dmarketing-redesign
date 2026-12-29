@@ -662,7 +662,7 @@
     <div class="etd-nytt-inn">
       <img src="../assets/etd-logo.svg" alt="" width="288" height="110">
       <div>
-        <p class="etd-nytt-navn">Dietrichs Marketing har byttet navn til ETD Consulting</p>
+        <p class="etd-nytt-navn">Dietrichs Marketing er nå slått sammen med ETD Consulting</p>
         <p class="etd-nytt-info">Ny nettside koster 3&nbsp;900&nbsp;kr eks. mva. Dere ser utkastet gratis først.</p>
       </div>
       <span class="etd-knapp">Gå til ETD Consulting</span>
@@ -1236,8 +1236,8 @@
     if(document.getElementById('dm-cc'))return;
     if(topp.getBoundingClientRect().bottom>0)return;
     clearInterval(t);try{sessionStorage.setItem(K,'1');}catch(e){}
-    var p=document.createElement('div');p.className='etd-pop';p.setAttribute('role','dialog');p.setAttribute('aria-label','Vi heter nå ETD Consulting');p.setAttribute('data-nosnippet','');
-    p.innerHTML='<button type="button" aria-label="Lukk">&times;</button><p class="etd-pop-navn">Vi heter nå ETD&nbsp;Consulting</p><p>Se nettsider vi har laget, priser og hvordan dere får et gratis utkast.</p><a class="etd-knapp" href="https://etdconsulting.no/nettside-du-styrer-selv/?fra=dmarketing">Gå til ETD Consulting</a>';
+    var p=document.createElement('div');p.className='etd-pop';p.setAttribute('role','dialog');p.setAttribute('aria-label','Vi er nå ETD Consulting');p.setAttribute('data-nosnippet','');
+    p.innerHTML='<button type="button" aria-label="Lukk">&times;</button><p class="etd-pop-navn">Vi er nå ETD&nbsp;Consulting</p><p>Se nettsider vi har laget, priser og hvordan dere får et gratis utkast.</p><a class="etd-knapp" href="https://etdconsulting.no/nettside-du-styrer-selv/?fra=dmarketing">Gå til ETD Consulting</a>';
     p.querySelector('button').addEventListener('click',lukk);document.addEventListener('keydown',esc);document.body.appendChild(p);
   }
   t=setInterval(vis,700);
