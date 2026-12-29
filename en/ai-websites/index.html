@@ -126,38 +126,8 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
 
-    /* --- Cookie-samtykke (Google Consent Mode v2) — Dietrichs Marketing --- */
+    /* Ingen informasjonskapsler: samtykke står alltid som avslått */
     gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
-    (function(){
-      var KEY='dm-cookie-consent', choice=null;
-      try{ choice=localStorage.getItem(KEY); }catch(e){}
-      function grant(){ gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}); }
-      if(choice==='granted'){ grant(); }
-      if(choice){ return; }
-      function showBanner(){
-        if(document.getElementById('dm-cc')) return;
-        var css='#dm-cc{position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#0F172A;color:#fff;font-family:"neue-haas-grotesk-text","Schibsted Grotesk",system-ui,sans-serif;box-shadow:0 -8px 30px rgba(0,0,0,.25)}'
-          +'#dm-cc .dm-cc-in{max-width:1100px;margin:0 auto;padding:18px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;justify-content:space-between}'
-          +'#dm-cc p{margin:0;font-size:13.5px;line-height:1.55;color:rgba(255,255,255,.78);max-width:62ch}'
-          +'#dm-cc a{color:#fff;text-decoration:underline;text-underline-offset:2px}'
-          +'#dm-cc .dm-cc-btns{display:flex;gap:10px;flex-shrink:0}'
-          +'#dm-cc button{font-family:inherit;font-size:13.5px;font-weight:600;border:0;border-radius:9px;padding:10px 18px;cursor:pointer;transition:opacity .15s,background .15s}'
-          +'#dm-cc .dm-cc-no{background:transparent;color:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.22)}'
-          +'#dm-cc .dm-cc-no:hover{color:#fff;border-color:rgba(255,255,255,.45)}'
-          +'#dm-cc .dm-cc-yes{background:#fff;color:#0F172A}'
-          +'#dm-cc .dm-cc-yes:hover{opacity:.88}'
-          +'@media(max-width:640px){#dm-cc .dm-cc-in{flex-direction:column;align-items:flex-start;padding:16px 18px}#dm-cc .dm-cc-btns{width:100%}#dm-cc button{flex:1}}';
-        var st=document.createElement('style'); st.textContent=css; document.head.appendChild(st);
-        var bar=document.createElement('div'); bar.id='dm-cc';
-        bar.setAttribute('role','dialog'); bar.setAttribute('aria-label','Cookie consent');
-        bar.innerHTML='<div class="dm-cc-in"><p>We use cookies for analytics and advertising to improve the website. Necessary cookies are always on. Read more in the <a href="https://dmarketing.no/en/privacy-policy/">privacy policy</a>.</p><div class="dm-cc-btns"><button type="button" class="dm-cc-no">Necessary only</button><button type="button" class="dm-cc-yes">Accept all</button></div></div>';
-        document.body.appendChild(bar);
-        function close(val){ try{localStorage.setItem(KEY,val);}catch(e){} if(val==='granted'){grant();} if(bar.parentNode){bar.parentNode.removeChild(bar);} }
-        bar.querySelector('.dm-cc-yes').addEventListener('click',function(){close('granted');});
-        bar.querySelector('.dm-cc-no').addEventListener('click',function(){close('denied');});
-      }
-      if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded',showBanner); } else { showBanner(); }
-    })();
     gtag('js', new Date());
     gtag('config', 'AW-18193599749');
     gtag('config', 'G-9MZXTCLH1H');
@@ -579,6 +549,7 @@
   <link rel="stylesheet" href="/css/dm-chrome.css?v=3">
 <link rel="stylesheet" href="/css/mck-theme.css?v=1">
 <script src="/js/mck-extras.js?v=1" defer></script>
+<link rel="stylesheet" href="/css/etd-nytt.css">
 </head>
 <body>
 <div class="dm-chrome"><header class="sticky top-0 z-40 bg-white/90 backdrop-blur-sm"><nav class="max-w-[1440px] mx-auto flex items-center justify-between px-4 h-16"><div class="flex items-center gap-10"><a href="/en/" class="flex items-center gap-2 group/logo flex-shrink-0"><img src="/assets/ms-icon-256x256.png" style="width:34px;height:34px;flex-shrink:0;" alt="Dietrichs Marketing logo"> <div style="font-family:Archivo,sans-serif;font-weight:700;font-size:20px;letter-spacing:0.01em;text-transform:uppercase;color:#0E1116;white-space:nowrap;">Dietrichs <span style="color:#1B34FF;">marketing</span><span class="sr-only">Dietrichs Marketing</span></div></a></div> <div class="hidden md:flex items-center gap-4"><ul class="hidden md:flex items-center gap-6 text-sm text-nav"><li><a href="/en/software-development/" class="hover:text-grey-900 transition-colors">Software Development</a></li><li><a href="/en/ai-websites/" class="hover:text-grey-900 transition-colors">AI Websites</a></li><li><a href="/en/articles/" class="hover:text-grey-900 transition-colors">Articles</a></li><li><a href="/en/partners/" class="hover:text-grey-900 transition-colors">Partners</a></li><li><a href="https://dmarketing.no/ai-nettsider/" class="hover:text-grey-900 transition-colors">NO</a></li></ul>  <!----><a href="/en/contact/" type="button" class="cursor-pointer transition-[background-color,border-color] duration-150 ease-out bg-blue-500 border-blue-500 hover:bg-blue-600 hover:border-blue-600 active:bg-blue-700 active:border-blue-700 text-white disabled:bg-grey-200 disabled:border-grey-200 disabled:text-grey-400 h-8 pl-3 pr-3 gap-2 text-xs focus-visible:outline-focus rounded-lg font-normal justify-center border inline-flex items-center whitespace-nowrap" disabled="false"><!--[-1--><!--]--> <!--[0--><!--[-1--><!---->Contact<!----><!--]--><!--]--> <!--[-1--><!--]--> <!--[-1--><!--]--><!----></a><!----><!----></div> <button type="button" class="md:hidden flex items-center justify-center size-8 -mr-1.5" aria-label="Open menu" aria-expanded="false"><!--[-1--><span class="flex flex-col gap-1.5"><span class="block h-0.5 w-6 bg-grey-900 rounded-sm"></span> <span class="block h-0.5 w-6 bg-grey-900 rounded-sm"></span> <span class="block h-0.5 w-6 bg-grey-900 rounded-sm"></span></span><!--]--></button></nav> <!--[-1--><!--]--></header></div>
@@ -626,6 +597,17 @@
   document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMenu();});
 })();
 </script>
+<a class="etd-nytt" href="https://etdconsulting.no/en/">
+  <div class="etd-nytt-inn">
+    <img src="/assets/etd-logo.svg" alt="" width="288" height="110">
+    <div>
+      <p class="etd-nytt-navn">Dietrichs Marketing has merged with ETD Consulting</p>
+      <p class="etd-nytt-info">You will now find our services at ETD Consulting. Read more about what we offer, and get in touch there.</p>
+    </div>
+    <span class="etd-knapp">Read more about our services &rarr;</span>
+  </div>
+</a>
+
 
   <div class="preloader" id="preloader" aria-hidden="true">
     <div class="preloader-top"></div>
@@ -658,7 +640,7 @@
 
       <!-- CTA buttons -->
       <div class="hero-cta">
-        <a class="hero-btn primary" href="/en/contact/">Request a free website draft
+        <a class="hero-btn primary" href="https://etdconsulting.no/en/contact/">Request a free website draft
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
         <a class="hero-btn ghost" href="#demo-video">Watch the demo</a>
@@ -903,237 +885,6 @@
   </section>
 
   <!-- ============================================== -->
-  <!-- SEKSJON 6: PRISER & PAKKER                      -->
-  <!-- ============================================== -->
-  <section id="priser" class="py-32 md:py-48 px-6 bg-white border-t border-zinc-100">
-    <div class="max-w-7xl mx-auto">
-
-      <div data-animate class="text-center mb-20 md:mb-24 max-w-3xl mx-auto">
-        <p class="text-sm font-semibold tracking-widest uppercase text-blue-600 mb-4">Pricing & packages</p>
-        <h2 class="font-display font-extrabold text-3xl md:text-5xl tracking-[-0.03em] text-[#0E1116] leading-[1.1] mb-5">
-          Choose the package that fits you.<br>
-          <span class="outline-text">Simple and predictable pricing.</span>
-        </h2>
-        <p class="text-base md:text-lg text-zinc-600 leading-relaxed">
-          One one-time payment, no lock-in. We build and set up everything for you, then you're independent for good.
-        </p>
-      </div>
-
-      <div data-stagger class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6 items-stretch">
-
-        <!-- 1. Gjør-det-selv -->
-        <div class="bg-white border border-zinc-200 rounded-2xl p-7 flex flex-col">
-          <div class="mb-5">
-            <h3 class="font-display font-bold text-lg text-[#0E1116] mb-1">Do-It-Yourself</h3>
-            <p class="text-xs text-zinc-500">For those with a 0 kr budget</p>
-          </div>
-          <div class="mb-6 pb-6 border-b border-zinc-100">
-            <div class="flex items-baseline gap-1">
-              <span class="font-display font-extrabold text-4xl text-[#0E1116] tracking-[-0.03em]">1 900</span>
-              <span class="text-sm text-zinc-500 font-medium">kr</span>
-            </div>
-            <p class="text-xs text-zinc-400 mt-1">One-time payment</p>
-          </div>
-          <ul class="space-y-3 text-sm text-zinc-700 mb-7 flex-1">
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Access to AI-ready source code (Astro template)</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>We host and update the website for you</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Video course: how to set up the website yourself</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Training: update content without knowing how to code</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>0 kr in monthly running costs</span>
-            </li>
-          </ul>
-          <a href="/en/contact/" class="block text-center border border-zinc-300 text-[#0E1116] font-semibold py-3 rounded-xl text-sm hover:border-blue-600 hover:text-blue-600 transition-colors">
-            Contact us
-          </a>
-        </div>
-
-        <!-- 2. Digital Grunnmur -->
-        <div class="bg-white border border-zinc-200 rounded-2xl p-7 flex flex-col">
-          <div class="mb-5">
-            <h3 class="font-display font-bold text-lg text-[#0E1116] mb-1">Digital Foundation</h3>
-            <p class="text-xs text-zinc-500">Online fast, fully done for you</p>
-          </div>
-          <div class="mb-6 pb-6 border-b border-zinc-100">
-            <div class="flex items-baseline gap-2 flex-wrap">
-              <span class="font-display font-extrabold text-4xl text-[#0E1116] tracking-[-0.03em]">3 900</span>
-              <span class="text-sm text-zinc-500 font-medium">kr</span>
-            </div>
-            <p class="text-xs text-zinc-400 mt-1">One-time payment</p>
-          </div>
-          <p class="text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-3">Everything from Do-It-Yourself, plus:</p>
-          <ul class="space-y-3 text-sm text-zinc-700 mb-7 flex-1">
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>We build, set up, and design it for you</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Up to 3 finished subpages</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Custom branding (logo, colors, fonts)</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Basic SEO setup (ready for Google)</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Fully launched on your own domain</span>
-            </li>
-          </ul>
-          <a href="/en/contact/" class="block text-center border border-zinc-300 text-[#0E1116] font-semibold py-3 rounded-xl text-sm hover:border-blue-600 hover:text-blue-600 transition-colors">
-            Contact us
-          </a>
-        </div>
-
-        <!-- 3. Autopilot Pro — MEST POPULÆR -->
-        <div class="relative bg-[#0B1F4A] text-white border-2 border-blue-500 rounded-2xl p-7 flex flex-col shadow-2xl lg:scale-[1.03] lg:-my-2">
-          <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-blue-600 text-white text-[10px] font-bold uppercase tracking-widest px-4 py-1.5 rounded-full whitespace-nowrap shadow-lg">
-            ★ Most popular
-          </div>
-          <div class="mb-5">
-            <h3 class="font-display font-bold text-lg text-white mb-1">Autopilot Pro</h3>
-            <p class="text-xs text-blue-200">Complete control</p>
-          </div>
-          <div class="mb-6 pb-6 border-b border-white/15">
-            <div class="flex items-baseline gap-1">
-              <span class="font-display font-extrabold text-4xl text-white tracking-[-0.03em]">12,900</span>
-              <span class="text-sm text-blue-200 font-medium">-13,900 kr</span>
-            </div>
-            <p class="text-xs text-blue-200/70 mt-1">One-time payment</p>
-          </div>
-          <p class="text-xs font-semibold uppercase tracking-wider text-blue-200 mb-3">Everything from Digital Foundation, plus:</p>
-          <ul class="space-y-3 text-sm text-white/90 mb-7 flex-1">
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8E99FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Up to 7 finished subpages</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8E99FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Integrations: booking, Google Maps, and more</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8E99FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Custom AI engine fed with your business data</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8E99FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Custom AI instructions ("tone of voice")</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8E99FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Extensive video guides · advanced AI features</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8E99FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span><strong class="text-white">Peace-of-mind guarantee:</strong> 1 month of free support</span>
-            </li>
-          </ul>
-          <a href="/en/contact/" class="block text-center bg-blue-600 hover:bg-blue-500 text-white font-semibold py-3 rounded-xl text-sm transition-colors glow-cta">
-            Contact us
-          </a>
-        </div>
-
-        <!-- 4. Premium Skreddersøm -->
-        <div class="bg-white border border-zinc-200 rounded-2xl p-7 flex flex-col">
-          <div class="mb-5">
-            <h3 class="font-display font-bold text-lg text-[#0E1116] mb-1">Premium Custom Build</h3>
-            <p class="text-xs text-zinc-500">For advanced requirements</p>
-          </div>
-          <div class="mb-6 pb-6 border-b border-zinc-100">
-            <div class="flex items-baseline gap-1">
-              <span class="font-display font-extrabold text-4xl text-[#0E1116] tracking-[-0.03em]">24,900</span>
-              <span class="text-sm text-zinc-500 font-medium">-39,000 kr</span>
-            </div>
-            <p class="text-xs text-zinc-400 mt-1">One-time payment</p>
-          </div>
-          <p class="text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-3">Everything from Autopilot Pro, plus:</p>
-          <ul class="space-y-3 text-sm text-zinc-700 mb-7 flex-1">
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Up to 15 subpages · complex structure</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Custom-designed components</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Advanced integrations · social feeds, multi-language</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Forms connected directly to your CRM (HubSpot and more)</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Dedicated development time and project manager</span>
-            </li>
-          </ul>
-          <a href="/en/contact/" class="block text-center border border-zinc-300 text-[#0E1116] font-semibold py-3 rounded-xl text-sm hover:border-blue-600 hover:text-blue-600 transition-colors">
-            Contact us
-          </a>
-        </div>
-
-      </div>
-
-      <!-- BANNER: Fleksibel betaling -->
-      <div data-animate class="mt-16 md:mt-24 bg-gradient-to-br from-[#ECEEFF] to-white border border-[#C7CEFF] rounded-3xl p-8 md:p-12">
-        <div class="grid md:grid-cols-3 gap-8 md:gap-10 items-start">
-
-          <div class="md:col-span-1">
-            <h3 class="font-display font-extrabold text-2xl md:text-3xl tracking-[-0.02em] text-[#0E1116] leading-tight mb-3">
-              Flexible and predictable <span class="text-blue-600">payment plan</span>
-            </h3>
-            <p class="text-sm text-zinc-600 leading-relaxed">
-              We offer interest-free installments over 2 to 3 months. You can also choose to delay your first invoice by up to 30 days. That way your website goes live <strong class="text-[#0E1116]">before you even need to pay.</strong>
-            </p>
-          </div>
-
-          <div class="md:col-span-2 grid sm:grid-cols-3 gap-4">
-
-            <div class="bg-white border border-zinc-200 rounded-2xl p-5">
-              <span class="banner-num">01</span>
-              <h4 class="font-display font-bold text-sm text-[#0E1116] mb-1.5">Split the payment</h4>
-              <p class="text-xs text-zinc-500 leading-relaxed">Pay over 2 or 3 months, with no extra cost or interest.</p>
-            </div>
-
-            <div class="bg-white border border-zinc-200 rounded-2xl p-5">
-              <span class="banner-num">02</span>
-              <h4 class="font-display font-bold text-sm text-[#0E1116] mb-1.5">Delay your first invoice</h4>
-              <p class="text-xs text-zinc-500 leading-relaxed">We start the project today, you can delay your first payment by up to 30 days.</p>
-            </div>
-
-            <div class="bg-white border border-zinc-200 rounded-2xl p-5">
-              <span class="banner-num">03</span>
-              <h4 class="font-display font-bold text-sm text-[#0E1116] mb-1.5">No lock-in</h4>
-              <p class="text-xs text-zinc-500 leading-relaxed">No subscription to cancel. You pay once, and you're done.</p>
-            </div>
-
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ============================================== -->
   <!-- SEKSJON 6.5: OFTE STILTE SPØRSMÅL (FAQ)         -->
   <!-- ============================================== -->
   <section id="faq" class="py-32 md:py-48 px-6 bg-[#FCFBF7] border-t border-zinc-100">
@@ -1268,7 +1019,7 @@
 <!-- FLOATING CTA (Midtstilt knapp) -->
   <div id="floating-cta"
        style="position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(20px) scale(0.9); z-index:999; opacity:0; transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); pointer-events:none;">
-    <a href="/en/contact/"
+    <a href="https://etdconsulting.no/en/contact/"
        style="display:inline-flex; align-items:center; gap:10px; background:#1B34FF; color:#fff; font-family:'Schibsted Grotesk',sans-serif; font-weight:600; font-size:15px; padding:14px 24px; border-radius:999px; text-decoration:none; white-space:nowrap; box-shadow: 0 10px 25px rgba(27, 52, 255, 0.35); border: 1px solid rgba(255,255,255,0.1);">
       Request a free draft
       <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
@@ -1396,18 +1147,6 @@
         });
       });
 
-      // 5. Scroll til pris-seksjonen → Sett priser
-      const priser = document.getElementById('priser');
-      if (priser) {
-        const obs = new IntersectionObserver(([e]) => {
-          if (e.isIntersecting) {
-            gtag('event', 'conversion', { send_to: 'AW-18193599749/u9igCNaT9MEcEIWaseND' });
-            obs.disconnect();
-          }
-        }, { threshold: 0.3 });
-        obs.observe(priser);
-      }
-
       // 6. Skjema sendt
       const form = document.getElementById('utkast-form');
       if (form) {
@@ -1445,5 +1184,6 @@
 })();
 </script>
 <div class="dm-chrome"><footer class="dmc-footer-rich"><div class="dmc-fr-top"><div class="dmc-fr-brand"><a href="/en/" class="dmc-fr-logo" aria-label="Dietrichs Marketing"><img src="/assets/ms-icon-256x256.png" alt="Dietrichs Marketing logo"><span>Dietrichs <b>marketing</b></span></a><p class="dmc-fr-desc">We use AI and modern technology to make Norwegian businesses more profitable.</p><a href="/en/contact/" class="dmc-fr-cta">Contact us</a></div><div class="dmc-fr-col"><h5>Services</h5><a href="/en/software-development/">Software Development</a><a href="/en/ai-websites/">AI Websites</a><a href="/en/articles/">Articles</a><a href="/en/partners/">Partners</a></div><div class="dmc-fr-col"><h5>Contact</h5><a href="/en/contact/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4V5Z"/></svg>Contact us</a><a href="tel:+4793439278"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 4h3l1.5 4-2 1.5a11 11 0 0 0 5.5 5.5L16 13l4 1.5v3a2 2 0 0 1-2 2C10.5 19.5 4.5 13.5 4.5 6a2 2 0 0 1 2-2Z"/></svg>+47 934 39 278</a><a href="mailto:adrian@etdconsulting.no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="1.5"/><path d="m4.5 6.5 7.5 6 7.5-6"/></svg>adrian@etdconsulting.no</a></div><div class="dmc-fr-col"><h5>Follow us</h5><a href="https://no.linkedin.com/company/dietrichs-marketing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>LinkedIn</a></div></div><div class="dmc-fr-bottom"><div class="dmc-fr-legal"><a href="/en/privacy-policy/">Privacy Policy</a><a href="/en/terms/">Terms</a></div><p>Org. no 928 758 737 &#183; &#169; 2026 Dietrichs Marketing</p></div></footer></div>
+<script src="/js/etd-pop.js" defer></script>
 </body>
 </html>

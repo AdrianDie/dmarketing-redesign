@@ -8,36 +8,6 @@
 
     /* --- Cookie-samtykke (Google Consent Mode v2) - Dietrichs Marketing --- */
     gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
-    (function(){
-      var KEY='dm-cookie-consent', choice=null;
-      try{ choice=localStorage.getItem(KEY); }catch(e){}
-      function grant(){ gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}); }
-      if(choice==='granted'){ grant(); }
-      if(choice){ return; }
-      function showBanner(){
-        if(document.getElementById('dm-cc')) return;
-        var css='#dm-cc{position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#0F172A;color:#fff;font-family:Inter,system-ui,sans-serif;box-shadow:0 -8px 30px rgba(0,0,0,.25)}'
-          +'#dm-cc .dm-cc-in{max-width:1100px;margin:0 auto;padding:18px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;justify-content:space-between}'
-          +'#dm-cc p{margin:0;font-size:13.5px;line-height:1.55;color:rgba(255,255,255,.78);max-width:62ch}'
-          +'#dm-cc a{color:#fff;text-decoration:underline;text-underline-offset:2px}'
-          +'#dm-cc .dm-cc-btns{display:flex;gap:10px;flex-shrink:0}'
-          +'#dm-cc button{font-family:inherit;font-size:13.5px;font-weight:600;border:0;border-radius:9px;padding:10px 18px;cursor:pointer;transition:opacity .15s,background .15s}'
-          +'#dm-cc .dm-cc-no{background:transparent;color:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.22)}'
-          +'#dm-cc .dm-cc-no:hover{color:#fff;border-color:rgba(255,255,255,.45)}'
-          +'#dm-cc .dm-cc-yes{background:#fff;color:#0F172A}'
-          +'#dm-cc .dm-cc-yes:hover{opacity:.88}'
-          +'@media(max-width:640px){#dm-cc .dm-cc-in{flex-direction:column;align-items:flex-start;padding:16px 18px}#dm-cc .dm-cc-btns{width:100%}#dm-cc button{flex:1}}';
-        var st=document.createElement('style'); st.textContent=css; document.head.appendChild(st);
-        var bar=document.createElement('div'); bar.id='dm-cc';
-        bar.setAttribute('role','dialog'); bar.setAttribute('aria-label','Samtykke til informasjonskapsler');
-        bar.innerHTML='<div class="dm-cc-in"><p>Vi bruker informasjonskapsler for analyse og annonsering for \u00e5 forbedre nettsiden. N\u00f8dvendige kapsler er alltid p\u00e5. Les mer i <a href="https://dmarketing.no/personvern/">personvernerkl\u00e6ringen</a>.</p><div class="dm-cc-btns"><button type="button" class="dm-cc-no">Bare n\u00f8dvendige</button><button type="button" class="dm-cc-yes">Godta alle</button></div></div>';
-        document.body.appendChild(bar);
-        function close(val){ try{localStorage.setItem(KEY,val);}catch(e){} if(val==='granted'){grant();} if(bar.parentNode){bar.parentNode.removeChild(bar);} }
-        bar.querySelector('.dm-cc-yes').addEventListener('click',function(){close('granted');});
-        bar.querySelector('.dm-cc-no').addEventListener('click',function(){close('denied');});
-      }
-      if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded',showBanner); } else { showBanner(); }
-    })();
     gtag("js", new Date());
     gtag("config", "G-9MZXTCLH1H");
     gtag("config", "AW-18193599749");
@@ -247,6 +217,7 @@
   <link rel="stylesheet" href="/css/dm-chrome.css?v=3">
 <link rel="stylesheet" href="/css/mck-theme.css?v=1">
 <script src="/js/mck-extras.js?v=1" defer></script>
+<link rel="stylesheet" href="/css/etd-nytt.css">
 </head>
 <body>
 <div class="dm-chrome"><header class="sticky top-0 z-40 bg-white/90 backdrop-blur-sm"><nav class="max-w-[1440px] mx-auto flex items-center justify-between px-4 h-16"><div class="flex items-center gap-10"><a href="/" class="flex items-center gap-2 group/logo flex-shrink-0"><img src="/assets/ms-icon-256x256.png" style="width:34px;height:34px;flex-shrink:0;" alt="Dietrichs Marketing logo"> <div style="font-family:Archivo,sans-serif;font-weight:700;font-size:20px;letter-spacing:0.01em;text-transform:uppercase;color:#0E1116;white-space:nowrap;">Dietrichs <span style="color:#1B34FF;">marketing</span><span class="sr-only">Dietrichs Marketing</span></div></a></div> <div class="hidden md:flex items-center gap-4"><ul class="hidden md:flex items-center gap-6 text-sm text-nav"><li><a href="/programvareutvikling/" class="hover:text-grey-900 transition-colors">Programvareutvikling</a></li><li><a href="/ai-nettsider/" class="hover:text-grey-900 transition-colors">AI-nettsider</a></li><li><a href="/artikler/" class="hover:text-grey-900 transition-colors">Artikler</a></li><li><a href="/samarbeidspartnere/" class="hover:text-grey-900 transition-colors">Samarbeidspartnere</a></li></ul>  <!----><a href="/kontakt/" type="button" class="cursor-pointer transition-[background-color,border-color] duration-150 ease-out bg-blue-500 border-blue-500 hover:bg-blue-600 hover:border-blue-600 active:bg-blue-700 active:border-blue-700 text-white disabled:bg-grey-200 disabled:border-grey-200 disabled:text-grey-400 h-8 pl-3 pr-3 gap-2 text-xs focus-visible:outline-focus rounded-lg font-normal justify-center border inline-flex items-center whitespace-nowrap" disabled="false"><!--[-1--><!--]--> <!--[0--><!--[-1--><!---->Ta kontakt<!----><!--]--><!--]--> <!--[-1--><!--]--> <!--[-1--><!--]--><!----></a><!----><!----></div> <button type="button" class="md:hidden flex items-center justify-center size-8 -mr-1.5" aria-label="Open menu" aria-expanded="false"><!--[-1--><span class="flex flex-col gap-1.5"><span class="block h-0.5 w-6 bg-grey-900 rounded-sm"></span> <span class="block h-0.5 w-6 bg-grey-900 rounded-sm"></span> <span class="block h-0.5 w-6 bg-grey-900 rounded-sm"></span></span><!--]--></button></nav> <!--[-1--><!--]--></header></div>
@@ -294,6 +265,17 @@
   document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMenu();});
 })();
 </script>
+<a class="etd-nytt" href="https://etdconsulting.no/nettside-du-styrer-selv/?fra=dmarketing">
+  <div class="etd-nytt-inn">
+    <img src="/assets/etd-logo.svg" alt="" width="288" height="110">
+    <div>
+      <p class="etd-nytt-navn">Dietrichs Marketing er nå slått sammen med ETD Consulting</p>
+      <p class="etd-nytt-info">Tilbudet om ny nettside finner dere nå hos ETD Consulting. Den koster 3&nbsp;900&nbsp;kr eks. mva., og dere ser utkastet gratis først.</p>
+    </div>
+    <span class="etd-knapp">Les mer om tilbudet &rarr;</span>
+  </div>
+</a>
+
 
 
   <article class="article-page">
@@ -411,5 +393,6 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script src="../app.js?v=18" defer></script>
 <div class="dm-chrome"><footer class="dmc-footer-rich"><div class="dmc-fr-top"><div class="dmc-fr-brand"><a href="/" class="dmc-fr-logo" aria-label="Dietrichs Marketing"><img src="/assets/ms-icon-256x256.png" alt="Dietrichs Marketing logo"><span>Dietrichs <b>marketing</b></span></a><p class="dmc-fr-desc">Vi bruker AI og moderne teknologi til &#229; gj&#248;re norske bedrifter mer l&#248;nnsomme.</p><a href="/kontakt/" class="dmc-fr-cta">Ta kontakt</a></div><div class="dmc-fr-col"><h5>Tjenester</h5><a href="/programvareutvikling/">Programvareutvikling</a><a href="/ai-nettsider/">AI-nettsider</a><a href="/artikler/">Artikler</a><a href="/samarbeidspartnere/">Samarbeidspartnere</a></div><div class="dmc-fr-col"><h5>Kontakt</h5><a href="/kontakt/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4V5Z"/></svg>Kontakt oss</a><a href="tel:+4793439278"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 4h3l1.5 4-2 1.5a11 11 0 0 0 5.5 5.5L16 13l4 1.5v3a2 2 0 0 1-2 2C10.5 19.5 4.5 13.5 4.5 6a2 2 0 0 1 2-2Z"/></svg>934 39 278</a><a href="mailto:adrian@etdconsulting.no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="1.5"/><path d="m4.5 6.5 7.5 6 7.5-6"/></svg>adrian@etdconsulting.no</a></div><div class="dmc-fr-col"><h5>F&#248;lg oss</h5><a href="https://no.linkedin.com/company/dietrichs-marketing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>LinkedIn</a></div></div><div class="dmc-fr-bottom"><div class="dmc-fr-legal"><a href="/personvern/">Personvern</a><a href="/vilkar/">Vilk&#229;r</a></div><p>Org.nr 928 758 737 &#183; &#169; 2026 Dietrichs Marketing</p></div></footer></div>
+<script src="/js/etd-pop.js" defer></script>
 </body>
 </html>

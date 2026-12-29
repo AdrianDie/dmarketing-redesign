@@ -126,14 +126,8 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
 
-    /* --- Cookie-samtykke (Google Consent Mode v2) — Dietrichs Marketing --- */
+    /* Ingen informasjonskapsler: samtykke står alltid som avslått */
     gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
-    (function(){
-      var KEY='dm-cookie-consent', choice=null;
-      try{ choice=localStorage.getItem(KEY); }catch(e){}
-      function grant(){ gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}); }
-      if(choice==='granted'){ grant(); }
-    })();
     gtag('js', new Date());
     gtag('config', 'AW-18193599749');
     gtag('config', 'G-9MZXTCLH1H');
