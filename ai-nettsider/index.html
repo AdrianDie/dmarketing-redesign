@@ -167,7 +167,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" href="https://fonts.gstatic.com/s/archivo/v19/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLydOxI.woff2" as="font" type="font/woff2" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Source+Serif+4:wght@300&family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link href="../assets/ms-icon-256x256.png" rel="shortcut icon" type="image/x-icon" />
   <script>try{if(sessionStorage.getItem('dm_pre'))document.documentElement.classList.add('no-preloader');else sessionStorage.setItem('dm_pre','1');}catch(e){}</script>
 
@@ -284,15 +284,27 @@
     @media (max-width: 768px) { .hero-cta .hero-btn { width: 100%; justify-content: center; } }
 
     /* Hero: sentrert tekst på varm papir, med tre sjekkpunkter under CTA */
+    .etd-nytt { display: block; background: #F5F5F3; border-bottom: 1px solid #E3E3DF; color: #051C2C; text-decoration: none; }
+    .etd-nytt-inn { max-width: 1120px; margin: 0 auto; padding: clamp(36px,5vw,60px) clamp(20px,5vw,32px); display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center; gap: 24px clamp(28px,4vw,56px); }
+    .etd-nytt img { display: block; width: 150px; height: auto; }
+    .etd-nytt-navn { margin: 0; font-family: 'Source Serif 4',Georgia,serif; font-weight: 300; font-size: clamp(1.75rem,3.1vw,2.5rem); line-height: 1.2; text-wrap: balance; }
+    .etd-nytt-info { margin: 12px 0 0; font-size: 1rem; line-height: 1.55; color: #44525D; }
+    .etd-knapp { display: inline-block; background: #051C2C; color: #fff; font-weight: 500; font-size: 1rem; padding: 15px 24px; white-space: nowrap; text-align: center; text-decoration: none; transition: background .2s; }
+    .etd-nytt:hover .etd-knapp, .etd-knapp:hover { background: #2251FF; }
+    .etd-nytt:focus-visible, .etd-pop a:focus-visible, .etd-pop button:focus-visible { outline: 3px solid #2251FF; outline-offset: 2px; }
+    @media (max-width: 860px) { .etd-nytt-inn { grid-template-columns: minmax(0,1fr); gap: 22px; } .etd-nytt img { width: 128px; } }
+
+    .etd-pop { position: fixed; left: 24px; bottom: 24px; z-index: 1000; width: 360px; padding: 28px; background: #fff; border-top: 3px solid #051C2C; box-shadow: 0 18px 50px rgba(5,28,44,.2); color: #051C2C; animation: etd-inn .35s ease-out; }
+    .etd-pop p { margin: 0; font-size: .95rem; line-height: 1.55; color: #44525D; }
+    .etd-pop .etd-pop-navn { margin: 0 32px 10px 0; font-family: 'Source Serif 4',Georgia,serif; font-weight: 300; font-size: 1.6rem; line-height: 1.2; color: #051C2C; }
+    .etd-pop .etd-knapp { display: block; margin-top: 20px; }
+    .etd-pop button { position: absolute; top: 10px; right: 10px; width: 44px; height: 44px; border: 0; background: none; color: #051C2C; font-size: 26px; line-height: 1; cursor: pointer; }
+    @keyframes etd-inn { from { opacity: 0; transform: translateY(16px); } }
+    @media (max-width: 640px) { .etd-pop { left: 12px; right: 12px; bottom: 12px; width: auto; padding: 22px 20px; } }
+    @media (prefers-reduced-motion: reduce) { .etd-pop { animation: none; } }
+
     .hero-intro { padding: clamp(72px,12vh,140px) clamp(20px,5vw,64px) clamp(64px,10vh,110px); }
     .hero-intro-inner { max-width: 780px; margin: 0 auto; text-align: center; }
-    .etd-boks { display: flex; align-items: center; justify-content: space-between; gap: 16px 28px; margin: 0 0 clamp(40px,6vh,64px); padding: 22px 26px; border-radius: 16px; background: #1B34FF; color: #fff; text-align: left; text-decoration: none; }
-    .etd-boks strong { display: block; font-size: 1.25rem; font-weight: 600; line-height: 1.3; }
-    .etd-boks small { display: block; margin-top: 4px; font-size: 0.95rem; line-height: 1.5; color: #fff; }
-    .etd-boks em { flex: none; font-style: normal; font-weight: 600; background: #fff; color: #0E1116; padding: 12px 20px; border-radius: 999px; }
-    .etd-boks:hover em { background: #E8EBFF; }
-    .etd-boks:focus-visible { outline: 3px solid #0E1116; outline-offset: 3px; }
-    @media (max-width: 640px) { .etd-boks { flex-direction: column; align-items: stretch; padding: 22px 20px; } .etd-boks em { text-align: center; } }
     .hero-intro-h1 {
       font-family: 'neue-haas-grotesk-display','Archivo',sans-serif; font-weight: 800;
       font-size: clamp(2.5rem,6vw,4.25rem); line-height: 1.05; letter-spacing: -0.03em;
@@ -646,13 +658,19 @@
   <!-- ============================================== -->
   <!-- SEKSJON 1: HERO                                 -->
   <!-- ============================================== -->
+  <a class="etd-nytt" href="https://etdconsulting.no/nettside-du-styrer-selv/?fra=dmarketing">
+    <div class="etd-nytt-inn">
+      <img src="../assets/etd-logo.svg" alt="" width="288" height="110">
+      <div>
+        <p class="etd-nytt-navn">Dietrichs Marketing har byttet navn til ETD Consulting</p>
+        <p class="etd-nytt-info">Ny nettside koster 3&nbsp;900&nbsp;kr eks. mva. Dere ser utkastet gratis først.</p>
+      </div>
+      <span class="etd-knapp">Gå til ETD Consulting</span>
+    </div>
+  </a>
+
   <header class="hero-intro">
     <div class="hero-intro-inner" data-animate>
-      <a class="etd-boks" href="https://etdconsulting.no/nettside-du-styrer-selv/?fra=dmarketing">
-        <span><strong>Ny nettside for 3&nbsp;900&nbsp;kr. Se utkastet gratis.</strong><small>Eks. mva. Dere betaler først når dere har godkjent nettsiden.</small></span>
-        <em>Se tilbudet hos ETD</em>
-      </a>
-
       <h1 class="hero-intro-h1">
         Bli helt selvgående<br>med nettsiden din.
       </h1>
@@ -1207,5 +1225,23 @@
 })();
 </script>
 <div class="dm-chrome"><footer class="dmc-footer-rich"><div class="dmc-fr-top"><div class="dmc-fr-brand"><a href="/" class="dmc-fr-logo" aria-label="Dietrichs Marketing"><img src="/assets/ms-icon-256x256.png" alt="Dietrichs Marketing logo"><span>Dietrichs <b>marketing</b></span></a><p class="dmc-fr-desc">Vi bruker AI og moderne teknologi til &#229; gj&#248;re norske bedrifter mer l&#248;nnsomme.</p><a href="/kontakt/" class="dmc-fr-cta">Ta kontakt</a></div><div class="dmc-fr-col"><h5>Tjenester</h5><a href="/programvareutvikling/">Programvareutvikling</a><a href="/ai-nettsider/">AI-nettsider</a><a href="/artikler/">Artikler</a><a href="/samarbeidspartnere/">Samarbeidspartnere</a></div><div class="dmc-fr-col"><h5>Kontakt</h5><a href="/kontakt/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4V5Z"/></svg>Kontakt oss</a><a href="tel:+4793439278"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 4h3l1.5 4-2 1.5a11 11 0 0 0 5.5 5.5L16 13l4 1.5v3a2 2 0 0 1-2 2C10.5 19.5 4.5 13.5 4.5 6a2 2 0 0 1 2-2Z"/></svg>934 39 278</a><a href="mailto:adrian@etdconsulting.no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="1.5"/><path d="m4.5 6.5 7.5 6 7.5-6"/></svg>adrian@etdconsulting.no</a></div><div class="dmc-fr-col"><h5>F&#248;lg oss</h5><a href="https://no.linkedin.com/company/dietrichs-marketing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>LinkedIn</a></div></div><div class="dmc-fr-bottom"><div class="dmc-fr-legal"><a href="/personvern/">Personvern</a><a href="/vilkar/">Vilk&#229;r</a></div><p>Org.nr 928 758 737 &#183; &#169; 2026 Dietrichs Marketing</p></div></footer></div>
+<script>
+/* Liten popup om navnebyttet. Vises én gang per besøk, etter at toppen er rullet forbi, aldri oppå cookie-valget. */
+(function(){
+  var K='etd-pop',topp=document.querySelector('.etd-nytt'),t;
+  try{if(sessionStorage.getItem(K))return;}catch(e){}
+  function lukk(){var p=document.querySelector('.etd-pop');if(p)p.remove();document.removeEventListener('keydown',esc);}
+  function esc(e){if(e.key==='Escape')lukk();}
+  function vis(){
+    if(document.getElementById('dm-cc'))return;
+    if(topp.getBoundingClientRect().bottom>0)return;
+    clearInterval(t);try{sessionStorage.setItem(K,'1');}catch(e){}
+    var p=document.createElement('div');p.className='etd-pop';p.setAttribute('role','dialog');p.setAttribute('aria-label','Vi heter nå ETD Consulting');p.setAttribute('data-nosnippet','');
+    p.innerHTML='<button type="button" aria-label="Lukk">&times;</button><p class="etd-pop-navn">Vi heter nå ETD&nbsp;Consulting</p><p>Se nettsider vi har laget, priser og hvordan dere får et gratis utkast.</p><a class="etd-knapp" href="https://etdconsulting.no/nettside-du-styrer-selv/?fra=dmarketing">Gå til ETD Consulting</a>';
+    p.querySelector('button').addEventListener('click',lukk);document.addEventListener('keydown',esc);document.body.appendChild(p);
+  }
+  t=setInterval(vis,700);
+})();
+</script>
 </body>
 </html>
