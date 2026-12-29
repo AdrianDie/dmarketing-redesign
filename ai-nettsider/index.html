@@ -293,6 +293,13 @@
     /* Hero: sentrert tekst på varm papir, med tre sjekkpunkter under CTA */
     .hero-intro { padding: clamp(72px,12vh,140px) clamp(20px,5vw,64px) clamp(64px,10vh,110px); }
     .hero-intro-inner { max-width: 780px; margin: 0 auto; text-align: center; }
+    .etd-boks { display: flex; align-items: center; justify-content: space-between; gap: 16px 28px; margin: 0 0 clamp(40px,6vh,64px); padding: 22px 26px; border-radius: 16px; background: #1B34FF; color: #fff; text-align: left; text-decoration: none; }
+    .etd-boks strong { display: block; font-size: 1.25rem; font-weight: 600; line-height: 1.3; }
+    .etd-boks small { display: block; margin-top: 4px; font-size: 0.95rem; line-height: 1.5; color: #fff; }
+    .etd-boks em { flex: none; font-style: normal; font-weight: 600; background: #fff; color: #0E1116; padding: 12px 20px; border-radius: 999px; }
+    .etd-boks:hover em { background: #E8EBFF; }
+    .etd-boks:focus-visible { outline: 3px solid #0E1116; outline-offset: 3px; }
+    @media (max-width: 640px) { .etd-boks { flex-direction: column; align-items: stretch; padding: 22px 20px; } .etd-boks em { text-align: center; } }
     .hero-intro-h1 {
       font-family: 'neue-haas-grotesk-display','Archivo',sans-serif; font-weight: 800;
       font-size: clamp(2.5rem,6vw,4.25rem); line-height: 1.05; letter-spacing: -0.03em;
@@ -648,6 +655,11 @@
   <!-- ============================================== -->
   <header class="hero-intro">
     <div class="hero-intro-inner" data-animate>
+      <a class="etd-boks" href="https://etdconsulting.no/nettside-du-styrer-selv/?fra=dmarketing">
+        <span><strong>Ny nettside for 3&nbsp;900&nbsp;kr. Se utkastet gratis.</strong><small>Eks. mva. Dere betaler først når dere har godkjent nettsiden.</small></span>
+        <em>Se tilbudet hos ETD</em>
+      </a>
+
       <h1 class="hero-intro-h1">
         Bli helt selvgående<br>med nettsiden din.
       </h1>
