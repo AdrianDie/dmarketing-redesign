@@ -237,13 +237,6 @@
       .frigjoring-tag { align-self: flex-start; }
     }
 
-    /* Fleksibel betaling-banner: nummer i stedet for ikon-boks */
-    .banner-num {
-      display: inline-block; font-family: 'neue-haas-grotesk-display','Archivo',sans-serif; font-weight: 700;
-      font-size: 1.4rem; line-height: 1; letter-spacing: -0.01em;
-      color: transparent; -webkit-text-stroke: 1px #1B34FF; margin-bottom: 12px;
-    }
-
     /* Outline-text (Webflow-stil headline-aksent) */
     .outline-text {
       color: inherit;
@@ -670,7 +663,7 @@
 
       <!-- CTA-knapper -->
       <div class="hero-cta">
-        <a class="hero-btn primary" href="../kontakt/">Bestill gratis nettsideutkast
+        <a class="hero-btn primary" href="https://etdconsulting.no/nettside-du-styrer-selv/?fra=dmarketing#utkast">Bestill gratis nettsideutkast
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
         <a class="hero-btn ghost" href="#demo-video">Se demovideo</a>
@@ -915,237 +908,6 @@
   </section>
 
   <!-- ============================================== -->
-  <!-- SEKSJON 6: PRISER & PAKKER                      -->
-  <!-- ============================================== -->
-  <section id="priser" class="py-32 md:py-48 px-6 bg-white border-t border-zinc-100">
-    <div class="max-w-7xl mx-auto">
-
-      <div data-animate class="text-center mb-20 md:mb-24 max-w-3xl mx-auto">
-        <p class="text-sm font-semibold tracking-widest uppercase text-blue-600 mb-4">Priser & pakker</p>
-        <h2 class="font-display font-extrabold text-3xl md:text-5xl tracking-[-0.03em] text-[#0E1116] leading-[1.1] mb-5">
-          Velg pakken som passer deg.<br>
-          <span class="outline-text">Enkel og forutsigbar pris.</span>
-        </h2>
-        <p class="text-base md:text-lg text-zinc-600 leading-relaxed">
-          Én engangssum, ingen bindingstid. Vi bygger og setter opp alt for deg, så er du selvstendig for godt.
-        </p>
-      </div>
-
-      <div data-stagger class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6 items-stretch">
-
-        <!-- 1. Gjør-det-selv -->
-        <div class="bg-white border border-zinc-200 rounded-2xl p-7 flex flex-col">
-          <div class="mb-5">
-            <h3 class="font-display font-bold text-lg text-[#0E1116] mb-1">Gjør-det-selv</h3>
-            <p class="text-xs text-zinc-500">For deg med 0 i budsjett</p>
-          </div>
-          <div class="mb-6 pb-6 border-b border-zinc-100">
-            <div class="flex items-baseline gap-1">
-              <span class="font-display font-extrabold text-4xl text-[#0E1116] tracking-[-0.03em]">1 900</span>
-              <span class="text-sm text-zinc-500 font-medium">kr</span>
-            </div>
-            <p class="text-xs text-zinc-400 mt-1">Engangssum</p>
-          </div>
-          <ul class="space-y-3 text-sm text-zinc-700 mb-7 flex-1">
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Tilgang til AI-klar kildekode (Astro-mal)</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Vi drifter og oppdaterer nettsiden for deg</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Videokurs: Slik setter du opp nettsiden selv</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Opplæring: Oppdater innhold uten å kunne kode</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>0 kr i månedlige driftskostnader</span>
-            </li>
-          </ul>
-          <a href="../kontakt/" class="block text-center border border-zinc-300 text-[#0E1116] font-semibold py-3 rounded-xl text-sm hover:border-blue-600 hover:text-blue-600 transition-colors">
-            Ta kontakt
-          </a>
-        </div>
-
-        <!-- 2. Digital Grunnmur -->
-        <div class="bg-white border border-zinc-200 rounded-2xl p-7 flex flex-col">
-          <div class="mb-5">
-            <h3 class="font-display font-bold text-lg text-[#0E1116] mb-1">Digital Grunnmur</h3>
-            <p class="text-xs text-zinc-500">Raskt på nett, fiks ferdig</p>
-          </div>
-          <div class="mb-6 pb-6 border-b border-zinc-100">
-            <div class="flex items-baseline gap-2 flex-wrap">
-              <span class="font-display font-extrabold text-4xl text-[#0E1116] tracking-[-0.03em]">3 900</span>
-              <span class="text-sm text-zinc-500 font-medium">kr</span>
-            </div>
-            <p class="text-xs text-zinc-400 mt-1">Engangssum</p>
-          </div>
-          <p class="text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-3">Alt fra Gjør-det-selv, pluss:</p>
-          <ul class="space-y-3 text-sm text-zinc-700 mb-7 flex-1">
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Vi bygger, setter opp og designer for deg</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Inntil 3 ferdige undersider</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Tilpasset merkevare (logo, farger, fonter)</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Grunnleggende SEO-oppsett (klar for Google)</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Ferdig lansert på ditt eget domene</span>
-            </li>
-          </ul>
-          <a href="../kontakt/" class="block text-center border border-zinc-300 text-[#0E1116] font-semibold py-3 rounded-xl text-sm hover:border-blue-600 hover:text-blue-600 transition-colors">
-            Ta kontakt
-          </a>
-        </div>
-
-        <!-- 3. Autopilot Pro — MEST POPULÆR -->
-        <div class="relative bg-[#0B1F4A] text-white border-2 border-blue-500 rounded-2xl p-7 flex flex-col shadow-2xl lg:scale-[1.03] lg:-my-2">
-          <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-blue-600 text-white text-[10px] font-bold uppercase tracking-widest px-4 py-1.5 rounded-full whitespace-nowrap shadow-lg">
-            ★ Mest populær
-          </div>
-          <div class="mb-5">
-            <h3 class="font-display font-bold text-lg text-white mb-1">Autopilot Pro</h3>
-            <p class="text-xs text-blue-200">Komplett kontroll</p>
-          </div>
-          <div class="mb-6 pb-6 border-b border-white/15">
-            <div class="flex items-baseline gap-1">
-              <span class="font-display font-extrabold text-4xl text-white tracking-[-0.03em]">12 900</span>
-              <span class="text-sm text-blue-200 font-medium">– 13 900 kr</span>
-            </div>
-            <p class="text-xs text-blue-200/70 mt-1">Engangssum</p>
-          </div>
-          <p class="text-xs font-semibold uppercase tracking-wider text-blue-200 mb-3">Alt fra Digital Grunnmur, pluss:</p>
-          <ul class="space-y-3 text-sm text-white/90 mb-7 flex-1">
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8E99FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Inntil 7 ferdige undersider</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8E99FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Integrasjoner: booking, Google Maps m.m.</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8E99FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Skreddersydd AI-motor matet med din bedrift</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8E99FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Tilpassede AI-instrukser ("Tone of Voice")</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8E99FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Omfattende videoguider · avanserte AI-funksjoner</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8E99FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span><strong class="text-white">Trygghetsgaranti:</strong> 1 mnd. gratis support</span>
-            </li>
-          </ul>
-          <a href="../kontakt/" class="block text-center bg-blue-600 hover:bg-blue-500 text-white font-semibold py-3 rounded-xl text-sm transition-colors glow-cta">
-            Ta kontakt
-          </a>
-        </div>
-
-        <!-- 4. Premium Skreddersøm -->
-        <div class="bg-white border border-zinc-200 rounded-2xl p-7 flex flex-col">
-          <div class="mb-5">
-            <h3 class="font-display font-bold text-lg text-[#0E1116] mb-1">Premium Skreddersøm</h3>
-            <p class="text-xs text-zinc-500">For avanserte krav</p>
-          </div>
-          <div class="mb-6 pb-6 border-b border-zinc-100">
-            <div class="flex items-baseline gap-1">
-              <span class="font-display font-extrabold text-4xl text-[#0E1116] tracking-[-0.03em]">24 900</span>
-              <span class="text-sm text-zinc-500 font-medium">– 39 000 kr</span>
-            </div>
-            <p class="text-xs text-zinc-400 mt-1">Engangssum</p>
-          </div>
-          <p class="text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-3">Alt fra Autopilot Pro, pluss:</p>
-          <ul class="space-y-3 text-sm text-zinc-700 mb-7 flex-1">
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Inntil 15 undersider · kompleks struktur</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Spesialutviklede designkomponenter</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Avanserte integrasjoner · sosiale feeds, flerspråk</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Skjemaer koblet rett til ditt CRM (HubSpot m.m.)</span>
-            </li>
-            <li class="flex gap-2.5">
-              <svg class="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B34FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Dedikert utviklingstid og prosjektleder</span>
-            </li>
-          </ul>
-          <a href="../kontakt/" class="block text-center border border-zinc-300 text-[#0E1116] font-semibold py-3 rounded-xl text-sm hover:border-blue-600 hover:text-blue-600 transition-colors">
-            Ta kontakt
-          </a>
-        </div>
-
-      </div>
-
-      <!-- BANNER: Fleksibel betaling -->
-      <div data-animate class="mt-16 md:mt-24 bg-gradient-to-br from-[#ECEEFF] to-white border border-[#C7CEFF] rounded-3xl p-8 md:p-12">
-        <div class="grid md:grid-cols-3 gap-8 md:gap-10 items-start">
-
-          <div class="md:col-span-1">
-            <h3 class="font-display font-extrabold text-2xl md:text-3xl tracking-[-0.02em] text-[#0E1116] leading-tight mb-3">
-              Fleksibel og forutsigbar <span class="text-blue-600">betalingsplan</span>
-            </h3>
-            <p class="text-sm text-zinc-600 leading-relaxed">
-              Vi tilbyr rentefri delbetaling over 2–3 måneder. Du kan også velge å utsette første faktura i inntil 30 dager. Slik får vi nettsiden din live <strong class="text-[#0E1116]">før du i det hele tatt trenger å betale.</strong>
-            </p>
-          </div>
-
-          <div class="md:col-span-2 grid sm:grid-cols-3 gap-4">
-
-            <div class="bg-white border border-zinc-200 rounded-2xl p-5">
-              <span class="banner-num">01</span>
-              <h4 class="font-display font-bold text-sm text-[#0E1116] mb-1.5">Del opp betalingen</h4>
-              <p class="text-xs text-zinc-500 leading-relaxed">Betal over 2 eller 3 måneder, uten ekstra kostnad eller renter.</p>
-            </div>
-
-            <div class="bg-white border border-zinc-200 rounded-2xl p-5">
-              <span class="banner-num">02</span>
-              <h4 class="font-display font-bold text-sm text-[#0E1116] mb-1.5">Utsett første faktura</h4>
-              <p class="text-xs text-zinc-500 leading-relaxed">Vi starter prosjektet i dag, du kan utsette første betaling i inntil 30 dager.</p>
-            </div>
-
-            <div class="bg-white border border-zinc-200 rounded-2xl p-5">
-              <span class="banner-num">03</span>
-              <h4 class="font-display font-bold text-sm text-[#0E1116] mb-1.5">Ingen binding</h4>
-              <p class="text-xs text-zinc-500 leading-relaxed">Ingen abonnement å si opp. Du betaler én gang, og er ferdig.</p>
-            </div>
-
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ============================================== -->
   <!-- SEKSJON 6.5: OFTE STILTE SPØRSMÅL (FAQ)         -->
   <!-- ============================================== -->
   <section id="faq" class="py-32 md:py-48 px-6 bg-[#FCFBF7] border-t border-zinc-100">
@@ -1280,7 +1042,7 @@
 <!-- FLOATING CTA (Midtstilt knapp) -->
   <div id="floating-cta"
        style="position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(20px) scale(0.9); z-index:999; opacity:0; transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); pointer-events:none;">
-    <a href="../kontakt/"
+    <a href="https://etdconsulting.no/nettside-du-styrer-selv/?fra=dmarketing#utkast"
        style="display:inline-flex; align-items:center; gap:10px; background:#1B34FF; color:#fff; font-family:'Schibsted Grotesk',sans-serif; font-weight:600; font-size:15px; padding:14px 24px; border-radius:999px; text-decoration:none; white-space:nowrap; box-shadow: 0 10px 25px rgba(27, 52, 255, 0.35); border: 1px solid rgba(255,255,255,0.1);">
       Bestill gratis utkast
       <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
@@ -1407,18 +1169,6 @@
           gtag('event', 'conversion', { send_to: 'AW-18193599749/KbvgCPrk8cEcEIWaseND' });
         });
       });
-
-      // 5. Scroll til pris-seksjonen → Sett priser
-      const priser = document.getElementById('priser');
-      if (priser) {
-        const obs = new IntersectionObserver(([e]) => {
-          if (e.isIntersecting) {
-            gtag('event', 'conversion', { send_to: 'AW-18193599749/u9igCNaT9MEcEIWaseND' });
-            obs.disconnect();
-          }
-        }, { threshold: 0.3 });
-        obs.observe(priser);
-      }
 
       // 6. Skjema sendt
       const form = document.getElementById('utkast-form');
